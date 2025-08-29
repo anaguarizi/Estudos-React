@@ -1,0 +1,74 @@
+.lista {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--primary-light);
+  padding: 5px 20px;
+  border-radius: 10px;
+  color: whitesmoke;
+  box-shadow: 5px 5px 5px var(--primary-dark);
+}
+
+.linhaLista {
+  list-style: none;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  line-height: 50px;
+}
+
+.linhaLista:hover{
+  cursor: pointer;
+}
+
+.ul {
+  padding: 0;
+}
+
+.title {
+  color: var(--primary);
+  text-shadow: 2px 2px 1px darkgray;
+}
+
+.header {
+  position: absolute;
+  left: 50%;
+  top: 30%;
+  transform: translate(-50%, -30%);
+}
+
+.containerClock {
+  position: absolute;
+  left: 50%;
+  top: 15%;
+  transform: translate(-50%, -20%);
+  text-align: center;
+}
+
+.botao {
+  border-radius: 8px;
+  border-color: transparent;
+  background-color: var(--primary-light);
+  color: whitesmoke;
+  padding: 10px;
+  font-family: 'Roboto', sans-serif;
+  font-size: medium;
+  font-weight: 500;
+  box-shadow: 3px 3px 3px var(--primary-dark);
+
+}
+
+.botao:hover{
+  cursor: pointer;
+  transform: scale(1.025);
+}
+
+.cronometro {
+  font-family: 'Roboto', sans-serif;
+  color: var(--primary-dark);
+  font-weight: bolder;
+}
+
+body {
+  background-color: #E3E3E3;
+}
